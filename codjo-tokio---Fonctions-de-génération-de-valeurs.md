@@ -10,32 +10,32 @@ Elles sont utilisables dans les valeurs des ```field``` ainsi que les ```paramet
 </td><td>génère un nombre de 6 digits dont 2 décimales<br/>Ex. : `1234.56`</td></tr>
 
 <tr><td>generateInt</td><td>
-&lt;field name="FIELD2"&gt;
-&nbsp;&nbsp;&lt;generateInt precision="3"/&gt;
+&lt;field name="FIELD2"&gt;<br/>
+&nbsp;&nbsp;&lt;generateInt precision="3"/&gt;<br/>
 &lt;/field&gt;
 </td><td>génère un entier de 3 digits<br/>Ex. : `354`</td></tr>
 
 <tr><td>generateString</td><td>
-&lt;field name="FIELD2"&gt;
-&nbsp;&nbsp;&lt;generateString precision="255"/&gt;
+&lt;field name="FIELD2"&gt;<br/>
+&nbsp;&nbsp;&lt;generateString precision="255"/&gt;<br/>
 &lt;/field&gt;
 </td><td>génère une chaine de 255 caractères</td></tr>
 
 <tr><td>generateBoolean</td><td>
-&lt;field name="FIELD2"&gt;
-&nbsp;&nbsp;&lt;generateBoolean/&gt;
+&lt;field name="FIELD2"&gt;<br/>
+&nbsp;&nbsp;&lt;generateBoolean/&gt;<br/>
 &lt;/field&gt;
 </td><td>génère "true" ou "false"</td></tr>
 
 <tr><td>generateDate</td><td>
-&lt;field name="FIELD2"&gt;
-&nbsp;&nbsp;&lt;generateDate/&gt;
+&lt;field name="FIELD2"&gt;<br/>
+&nbsp;&nbsp;&lt;generateDate/&gt;<br/>
 &lt;/field&gt;
 </td><td>génère une ```Date```<br/>Ex. : `1997-01-01`</td></tr>
 
 <tr><td>generateDateTime</td><td>
-&lt;field name="FIELD2"&gt;
-&nbsp;&nbsp;&lt;generateDateTime/&gt;
+&lt;field name="FIELD2"&gt;<br/>
+&nbsp;&nbsp;&lt;generateDateTime/&gt;<br/>
 &lt;/field&gt;
 </td><td>génère un ```DateTime```<br/>Ex. : `1997-01-01 03:54:05.0`</td></tr>
 </table>
