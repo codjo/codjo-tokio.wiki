@@ -2,7 +2,7 @@ L'attribut ```autoComplete``` a été mis en place dans les balises ```row```, `
 Il permet de générer automatiquement des valeurs :
 
 * pour les ```fields``` non renseignés.
-* pour les clés étrangères : Cf. [[doc|codjo-tokio - Résolution des clés étrangères]]
+* pour les clés étrangères : Cf. [[doc|Résolution des clés étrangères]]
 
 <u>Exemple</u>
 ```xml
