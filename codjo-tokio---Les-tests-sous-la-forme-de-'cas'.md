@@ -1,6 +1,4 @@
-{excerpt:hidden=true}
 La librairie offre à présent la faculté de décrire les tests sous la forme de "cas de tests". Cette fonctionnalité s'avère particulièrement utile lorsque l'on doit écrire une série de tests dont les données diffèrent peu les unes des autres (par exemple, si l'on doit écrire un cas 'nominal' et plusieurs cas dégradés pour tester une fonctionnalité).
-{excerpt}
 
 Le but de la fonctionnalité est de permettre l'écriture de tests fonctionnels de la manière la plus synthétique possible en autorisant la décomposition des tests sous forme de "cas de tests". 
 
