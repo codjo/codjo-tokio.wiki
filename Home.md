@@ -17,8 +17,8 @@ Tokio est une LibrairieBackOffice ayant pour but de faciliter l'écriture des te
 
 ## Utilisation avancée
 
-* [[codjo-tokio - Nouveau formalisme tokio]]
-* [[codjo-tokio - IHM tokio-viewer]]
+* [[Nouveau formalisme tokio]]
+* [[IHM tokio-viewer]]
 
 
 ## Notes
