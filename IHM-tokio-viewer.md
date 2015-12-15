@@ -5,7 +5,7 @@
 
 #### Lancement
 
-Voir la documentation du plugin pour intelliJ : [[codjo-tokio-viewer|framework:agf-tokio-viewer]]
+Voir la documentation du plugin pour intelliJ : [[codjo-tokio-viewer|codjo-tokio-viewer]]
 
 #### Visualisation de l'origine d'une ligne
 
