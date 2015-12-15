@@ -1,41 +1,48 @@
 Les fonctions de générations permettent de générer des données uniques qui ne sont pas pertinentes dans le cadre du test.
 Elles sont utilisables dans les valeurs des ```field``` ainsi que les ```parameter``` des entités
 
-|| Fonction || Exemple || Explication
-| generateNumeric | ```
-<field name="FIELD2">
-  <generateNumeric precision="6,2"/>
-</field>```| génère un nombre de 6 digits dont 2 décimales
-Ex. : ```1234.56``` |
-| generateInt | ```
-<field name="FIELD2">
-  <generateInt precision="3"/>
-</field>```| génère un entier de 3 digits
-Ex. : ```354``` |
-| generateString | ```
-<field name="FIELD2">
-  <generateString precision="255"/>
-</field>```| génère une chaine de 255 caractères |
-| generateBoolean | ```
-<field name="FIELD2">
-  <generateBoolean />
-</field>```| génère "true" ou "false" |
-| generateDate | ```
-<field name="FIELD2">
-  <generateDate/>
-</field>```| génère une ```Date```
-Ex. : ```1997-01-01``` |
-| generateDateTime | ```
-<field name="FIELD2">
-  <generateDateTime/>
-</field>```| génère un ```DateTime```
-Ex. : ```1997-01-01 03:54:05.0``` |
+<table>
+<tr><th>Fonction</th><th>Exemple</th><th>Explication</th></tr>
+<tr><td>generateNumeric</td><td>
+&lt;field name="FIELD2"&gt;<br/>
+&nbsp;&nbsp;&lt;generateNumeric precision="6,2"/&gt;<br/>
+&lt;/field&gt;
+</td><td>génère un nombre de 6 digits dont 2 décimales<br/>Ex. : `1234.56`</td></tr>
+
+<tr><td>generateInt</td><td>
+&lt;field name="FIELD2"&gt;
+&nbsp;&nbsp;&lt;generateInt precision="3"/&gt;
+&lt;/field&gt;
+</td><td>génère un entier de 3 digits<br/>Ex. : `354`</td></tr>
+
+<tr><td>generateString</td><td>
+&lt;field name="FIELD2"&gt;
+&nbsp;&nbsp;&lt;generateString precision="255"/&gt;
+&lt;/field&gt;
+</td><td>génère une chaine de 255 caractères</td></tr>
+
+<tr><td>generateBoolean</td><td>
+&lt;field name="FIELD2"&gt;
+&nbsp;&nbsp;&lt;generateBoolean/&gt;
+&lt;/field&gt;
+</td><td>génère "true" ou "false"</td></tr>
+
+<tr><td>generateDate</td><td>
+&lt;field name="FIELD2"&gt;
+&nbsp;&nbsp;&lt;generateDate/&gt;
+&lt;/field&gt;
+</td><td>génère une ```Date```<br/>Ex. : `1997-01-01`</td></tr>
+
+<tr><td>generateDateTime</td><td>
+&lt;field name="FIELD2"&gt;
+&nbsp;&nbsp;&lt;generateDateTime/&gt;
+&lt;/field&gt;
+</td><td>génère un ```DateTime```<br/>Ex. : `1997-01-01 03:54:05.0`</td></tr>
+</table>
 
 exemples :
 * Utilisation avec un ```parameter```
 
-{section}
-{column:width=100%}
 Dans l'entité (valeur par défaut) :
 ```
 <entity id="MyEntity">
@@ -51,9 +58,6 @@ Dans l'entité (valeur par défaut) :
 </entity>
 ```
 
-{column}
-
-{column:width=100%}
 Dans le tokio :
 ```
 <create-entity name="MyEntity">
@@ -63,5 +67,3 @@ Dans le tokio :
   </parameter>
 </create-entity>
 ```
-{column}
-{section
